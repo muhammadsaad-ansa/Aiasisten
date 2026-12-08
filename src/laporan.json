@@ -1,0 +1,62 @@
+{
+  "saad": {
+    "ringkasan": "Proses rekrutmen kandidat kreator dan evaluasi kinerja HRD berjalan lancar.",
+    "menunggu": [
+      "Setujui kontrak kerja talent baru"
+    ],
+    "angka": [
+      {
+        "label": "Kandidat HRD",
+        "nilai": "8 orang"
+      }
+    ]
+  },
+  "hamza": {
+    "ringkasan": "Skrip dan storyboard video animasi edukasi 3D episode terbaru selesai ditulis.",
+    "menunggu": [
+      "Review naskah video animasi"
+    ],
+    "angka": [
+      {
+        "label": "Skrip aktif",
+        "nilai": "3 naskah"
+      }
+    ]
+  },
+  "abbas": {
+    "ringkasan": "Analisis data dan riset tren penonton video menunjukkan peningkatan 35%.",
+    "mendesak": [
+      "Tenggat riset keyword video trending sore ini"
+    ]
+  },
+  "aziz": {
+    "ringkasan": "Koordinasi tim dan manajemen operasional on-track sesuai arahan manajer.",
+    "menunggu": [
+      "Approve jadwal produksi video bulan depan"
+    ],
+    "angka": [
+      {
+        "label": "Project manajer",
+        "nilai": "5 project"
+      }
+    ]
+  },
+  "ilyas": {
+    "ringkasan": "Pengelolaan dan rekapitulasi laporan harian tim video rampung.",
+    "angka": [
+      {
+        "label": "Laporan beres",
+        "nilai": "12 berkas"
+      }
+    ]
+  },
+  "izzat": {
+    "ringkasan": "Desain karakter 3D dan pembuaten animasi scene utama siap dirender.",
+    "angka": [
+      {
+        "label": "Aset animasi",
+        "nilai": "24 aset"
+      }
+    ]
+  }
+}

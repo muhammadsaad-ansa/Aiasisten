@@ -1,0 +1,6 @@
+{
+  "name": "Kantor AI 3D",
+  "description": "Kantor isometrik 3D interaktif untuk agen AI dengan Three.js dan React",
+  "requestPermissions": [],
+  "capabilities": []
+}
